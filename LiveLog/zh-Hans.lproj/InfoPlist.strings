@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "参战记录";
+"NSPhotoLibraryUsageDescription" = "用于选择演出照片或读取导入口令二维码。";
+"NSPhotoLibraryAddUsageDescription" = "将制作的卡片保存到相册。";
+"NSUserNotificationsUsageDescription" = "接收入金期限、抽选结果和演出计划的提醒。";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "将选中的演出加入日历。";
+"NSAppleMusicUsageDescription" = "匹配曲目并用选中的歌曲创建歌单。";

@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "參戰記錄";
+"NSPhotoLibraryUsageDescription" = "用來選擇演出照片或讀取匯入口令 QR Code。";
+"NSPhotoLibraryAddUsageDescription" = "將製作的卡片儲存至相簿。";
+"NSUserNotificationsUsageDescription" = "接收付款期限、抽選結果與演出計畫的提醒。";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "將選取的演出加入行事曆。";
+"NSAppleMusicUsageDescription" = "比對曲目並以選取的歌曲建立歌單。";

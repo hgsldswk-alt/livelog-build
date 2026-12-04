@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "参戦記録";
+"NSPhotoLibraryUsageDescription" = "公演の記録や QR の読み取りに選んだ写真を使います。";
+"NSPhotoLibraryAddUsageDescription" = "作成したカードを写真ライブラリに保存します。";
+"NSUserNotificationsUsageDescription" = "入金期限、抽選結果、公演予定をお知らせします。";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "選んだ公演をカレンダーに追加します。";
+"NSAppleMusicUsageDescription" = "曲名を照合し、選んだ曲でプレイリストを作成します。";

@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "Live Log";
+"NSPhotoLibraryUsageDescription" = "Choose photos for show records or to read import codes.";
+"NSPhotoLibraryAddUsageDescription" = "Save the cards you create to Photos.";
+"NSUserNotificationsUsageDescription" = "Receive reminders for payments, lottery results and upcoming shows.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Add selected shows to your calendar.";
+"NSAppleMusicUsageDescription" = "Match tracks and create a playlist with the songs you choose.";
